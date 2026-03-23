@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="380" viewBox="0 0 300 380">
+  <rect width="300" height="380" fill="#EDE6DC"/>
+  <circle cx="150" cy="140" r="60" fill="#C9A96E" opacity="0.3"/>
+  <rect x="100" y="200" width="100" height="80" rx="10" fill="#C9A96E" opacity="0.2"/>
+  <text x="150" y="320" text-anchor="middle" font-family="Josefin Sans, sans-serif" font-size="14" fill="#8FA98F" font-weight="600">AUTHOR PHOTO</text>
+  <text x="150" y="345" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11" fill="#5A5A5A">Placeholder</text>
+</svg>

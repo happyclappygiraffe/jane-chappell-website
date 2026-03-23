@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Newsletter — Jane Chappell Author</title>
+  <meta name="description" content="Sign up for Jane Chappell's newsletter for updates on new books, events, and behind-the-scenes writing news.">
+  <link rel="canonical" href="https://janechappell.com/newsletter.html">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <header class="header" role="banner">
+    <div class="header__inner">
+      <a href="index.html" class="header__logo" aria-label="Jane Chappell Home">Jane Chappell</a>
+      <button class="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span class="hamburger__line"></span>
+        <span class="hamburger__line"></span>
+        <span class="hamburger__line"></span>
+      </button>
+      <nav class="nav" role="navigation" aria-label="Main navigation">
+        <ul class="nav__list">
+          <li><a href="index.html" class="nav__link">Home</a></li>
+          <li><a href="about.html" class="nav__link">About</a></li>
+          <li><a href="book.html" class="nav__link">The Book</a></li>
+          <li><a href="events.html" class="nav__link">Events</a></li>
+          <li><a href="contact.html" class="nav__link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="nav-overlay"></div>
+  </header>
+
+  <section class="page-header">
+    <div class="container">
+      <h1 class="page-header__title">Newsletter</h1>
+      <p class="page-header__description">Stay up to date with Jane's latest news</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container container--narrow">
+      <div class="card animate-on-scroll" style="text-align: center; padding: 3rem 2rem;">
+        <h2>Join Jane's Mailing List</h2>
+        <p style="margin: 1rem auto 2rem; max-width: 500px;">Be the first to hear about new books, upcoming events, exclusive behind-the-scenes content, and special reader offers. No spam — just the good stuff, a few times a year.</p>
+
+        <form data-form="newsletter" id="newsletter-page-form" style="max-width: 450px; margin: 0 auto; text-align: left;">
+          <div class="form-group">
+            <label for="nl-page-name" class="form-label">First Name</label>
+            <input type="text" id="nl-page-name" name="firstName" class="form-input" placeholder="Your first name" autocomplete="given-name">
+          </div>
+          <div class="form-group">
+            <label for="nl-page-email" class="form-label">Email Address *</label>
+            <input type="email" id="nl-page-email" name="email" class="form-input" placeholder="you@example.com" required autocomplete="email">
+          </div>
+          <div class="form-group">
+            <div class="form-checkbox">
+              <input type="checkbox" id="nl-page-consent" name="consent" required>
+              <label for="nl-page-consent">I agree to receive email updates from Jane Chappell about new books, events, and writing news. I can unsubscribe at any time. See the <a href="privacy.html">Privacy Policy</a>.</label>
+            </div>
+          </div>
+          <button type="submit" class="btn btn--primary" style="width: 100%;">Subscribe</button>
+        </form>
+
+        <p class="text-small text-muted" style="margin-top: 1.5rem;">After subscribing, you'll receive a confirmation email to verify your address (double opt-in). You can unsubscribe at any time.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--alt">
+    <div class="container container--narrow text-center animate-on-scroll">
+      <h2>What to Expect</h2>
+      <div class="grid grid--3" style="margin-top: 2rem; text-align: center;">
+        <div>
+          <div style="font-size: 2.5rem; margin-bottom: 0.75rem;">📚</div>
+          <h4 style="text-transform: none;">Book News</h4>
+          <p class="text-small text-muted">Be the first to know about new releases, cover reveals, and excerpt previews.</p>
+        </div>
+        <div>
+          <div style="font-size: 2.5rem; margin-bottom: 0.75rem;">🎤</div>
+          <h4 style="text-transform: none;">Events</h4>
+          <p class="text-small text-muted">Get invitations to book signings, talks, and festival appearances near you.</p>
+        </div>
+        <div>
+          <div style="font-size: 2.5rem; margin-bottom: 0.75rem;">✍️</div>
+          <h4 style="text-transform: none;">Behind the Scenes</h4>
+          <p class="text-small text-muted">Glimpses into Jane's writing process, research adventures, and reading recommendations.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer__inner">
+      <div>
+        <h3 class="footer__heading">Jane Chappell</h3>
+        <p class="footer__text">Author of <em>A Very British Affair</em>.</p>
+        <div class="footer__social">
+          <a href="#" class="footer__social-link" aria-label="Instagram">📷</a>
+          <a href="#" class="footer__social-link" aria-label="Facebook">📘</a>
+          <a href="#" class="footer__social-link" aria-label="X / Twitter">🐦</a>
+        </div>
+      </div>
+      <div>
+        <h3 class="footer__heading">Quick Links</h3>
+        <div class="footer__links">
+          <a href="about.html" class="footer__link">About Jane</a>
+          <a href="book.html" class="footer__link">The Book</a>
+          <a href="events.html" class="footer__link">Events</a>
+          <a href="contact.html" class="footer__link">Contact</a>
+          <a href="newsletter.html" class="footer__link">Newsletter</a>
+        </div>
+      </div>
+      <div>
+        <h3 class="footer__heading">Legal</h3>
+        <div class="footer__links">
+          <a href="privacy.html" class="footer__link">Privacy Policy</a>
+          <a href="cookies.html" class="footer__link">Cookie Policy</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom"><p>&copy; 2026 Jane Chappell. All rights reserved.</p></div>
+  </footer>
+
+  <div class="cookie-banner" id="cookie-banner" role="dialog" aria-label="Cookie consent">
+    <div class="cookie-banner__inner">
+      <div class="cookie-banner__text"><p>We use cookies to enhance your experience. Read our <a href="cookies.html">Cookie Policy</a>.</p></div>
+      <div class="cookie-banner__buttons">
+        <button class="cookie-banner__btn cookie-banner__btn--accept" data-cookie-accept>Accept All</button>
+        <button class="cookie-banner__btn cookie-banner__btn--reject" data-cookie-reject>Reject All</button>
+        <button class="cookie-banner__btn cookie-banner__btn--manage" data-cookie-manage>Manage Preferences</button>
+      </div>
+    </div>
+  </div>
+  <div class="cookie-modal" id="cookie-modal" role="dialog" aria-label="Cookie preferences">
+    <div class="cookie-modal__content">
+      <h3 style="margin-bottom:1rem">Cookie Preferences</h3>
+      <p class="text-small text-muted" style="margin-bottom:1.5rem">Choose which cookies to allow.</p>
+      <div class="cookie-modal__category"><div class="cookie-modal__category-info"><h4>Essential</h4><p>Required for the site to function.</p></div><label class="toggle"><input type="checkbox" checked disabled><span class="toggle__slider"></span></label></div>
+      <div class="cookie-modal__category"><div class="cookie-modal__category-info"><h4>Analytics</h4><p>Helps us improve the site.</p></div><label class="toggle"><input type="checkbox" id="cookie-analytics"><span class="toggle__slider"></span></label></div>
+      <div class="cookie-modal__category"><div class="cookie-modal__category-info"><h4>Marketing</h4><p>Newsletter and social integrations.</p></div><label class="toggle"><input type="checkbox" id="cookie-marketing"><span class="toggle__slider"></span></label></div>
+      <div style="display:flex;gap:0.75rem;margin-top:1.5rem"><button class="btn btn--sage btn--small" data-cookie-save>Save</button><button class="btn btn--secondary btn--small" data-cookie-close>Cancel</button></div>
+    </div>
+  </div>
+
+  <button class="back-to-top" aria-label="Back to top">↑</button>
+  <script src="js/main.js"></script>
+</body>
+</html>

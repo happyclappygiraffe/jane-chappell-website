@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Jane Chappell — Author</title>
+  <meta name="description" content="Get in touch with Jane Chappell, author of A Very British Affair. Send a message for general enquiries, media requests, or reader feedback.">
+  <meta property="og:title" content="Contact Jane Chappell">
+  <meta property="og:description" content="Get in touch with Jane Chappell, author of A Very British Affair.">
+  <link rel="canonical" href="https://janechappell.com/contact.html">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <header class="header" role="banner">
+    <div class="header__inner">
+      <a href="index.html" class="header__logo" aria-label="Jane Chappell Home">Jane Chappell</a>
+      <button class="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span class="hamburger__line"></span>
+        <span class="hamburger__line"></span>
+        <span class="hamburger__line"></span>
+      </button>
+      <nav class="nav" role="navigation" aria-label="Main navigation">
+        <ul class="nav__list">
+          <li><a href="index.html" class="nav__link">Home</a></li>
+          <li><a href="about.html" class="nav__link">About</a></li>
+          <li><a href="book.html" class="nav__link">The Book</a></li>
+          <li><a href="events.html" class="nav__link">Events</a></li>
+          <li><a href="contact.html" class="nav__link nav__link--active">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="nav-overlay"></div>
+  </header>
+
+  <section class="page-header">
+    <div class="container">
+      <h1 class="page-header__title">Contact</h1>
+      <p class="page-header__description">Jane would love to hear from you</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container container--narrow">
+      <div class="grid grid--2" style="align-items: start;">
+        <!-- CONTACT FORM -->
+        <div>
+          <h2 class="animate-on-scroll">Send a Message</h2>
+          <form class="card animate-on-scroll" data-form="contact" id="contact-form" style="margin-top: 1.5rem;">
+            <div class="form-group">
+              <label for="contact-name" class="form-label">Your Name *</label>
+              <input type="text" id="contact-name" name="name" class="form-input" required minlength="2" autocomplete="name">
+            </div>
+            <div class="form-group">
+              <label for="contact-email" class="form-label">Email Address *</label>
+              <input type="email" id="contact-email" name="email" class="form-input" required autocomplete="email">
+            </div>
+            <div class="form-group">
+              <label for="contact-subject" class="form-label">Subject *</label>
+              <select id="contact-subject" name="subject" class="form-select" required>
+                <option value="">Please select...</option>
+                <option value="reader-feedback">Reader Feedback</option>
+                <option value="media-press">Media / Press Enquiry</option>
+                <option value="rights">Rights / Publishing Enquiry</option>
+                <option value="events">Event Enquiry</option>
+                <option value="general">General Message</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="contact-message" class="form-label">Message *</label>
+              <textarea id="contact-message" name="message" class="form-textarea" required minlength="10" placeholder="Write your message here..."></textarea>
+            </div>
+            <div class="form-group">
+              <div class="form-checkbox">
+                <input type="checkbox" id="contact-consent" name="consent" required>
+                <label for="contact-consent">I consent to Jane Chappell storing my submitted information so she can respond to my enquiry. See the <a href="privacy.html">Privacy Policy</a> for details.</label>
+              </div>
+            </div>
+            <button type="submit" class="btn btn--primary">Send Message</button>
+          </form>
+        </div>
+
+        <!-- SIDEBAR INFO -->
+        <div class="animate-on-scroll" style="margin-top: 3.5rem;">
+          <div class="card">
+            <h3>Other Ways to Reach Jane</h3>
+            <p style="margin-top: 1rem;"><strong>For events:</strong> Use the <a href="events.html">Events page</a> booking form.</p>
+            <p><strong>For rights &amp; publishing:</strong> Please contact Pluckrose Press directly.</p>
+            <p><strong>Social media:</strong></p>
+            <div style="display: flex; gap: 0.75rem; margin-top: 0.5rem;">
+              <a href="#" class="btn btn--sage btn--small">Instagram</a>
+              <a href="#" class="btn btn--sage btn--small">Facebook</a>
+            </div>
+            <p class="text-small text-muted" style="margin-top: 1rem;"><em>[Placeholder — update with real social links]</em></p>
+          </div>
+
+          <div class="card" style="margin-top: 1.5rem;">
+            <h3>Response Times</h3>
+            <p style="margin-top: 1rem;">Jane reads every message personally. Please allow up to 5 working days for a reply. For urgent media enquiries, please mark your subject accordingly.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer__inner">
+      <div>
+        <h3 class="footer__heading">Jane Chappell</h3>
+        <p class="footer__text">Author of <em>A Very British Affair</em>.</p>
+        <div class="footer__social">
+          <a href="#" class="footer__social-link" aria-label="Instagram">📷</a>
+          <a href="#" class="footer__social-link" aria-label="Facebook">📘</a>
+          <a href="#" class="footer__social-link" aria-label="X / Twitter">🐦</a>
+        </div>
+      </div>
+      <div>
+        <h3 class="footer__heading">Quick Links</h3>
+        <div class="footer__links">
+          <a href="about.html" class="footer__link">About Jane</a>
+          <a href="book.html" class="footer__link">The Book</a>
+          <a href="events.html" class="footer__link">Events</a>
+          <a href="contact.html" class="footer__link">Contact</a>
+          <a href="newsletter.html" class="footer__link">Newsletter</a>
+        </div>
+      </div>
+      <div>
+        <h3 class="footer__heading">Legal</h3>
+        <div class="footer__links">
+          <a href="privacy.html" class="footer__link">Privacy Policy</a>
+          <a href="cookies.html" class="footer__link">Cookie Policy</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom"><p>&copy; 2026 Jane Chappell. All rights reserved.</p></div>
+  </footer>
+
+  <div class="cookie-banner" id="cookie-banner" role="dialog" aria-label="Cookie consent">
+    <div class="cookie-banner__inner">
+      <div class="cookie-banner__text"><p>We use cookies to enhance your experience. Read our <a href="cookies.html">Cookie Policy</a>.</p></div>
+      <div class="cookie-banner__buttons">
+        <button class="cookie-banner__btn cookie-banner__btn--accept" data-cookie-accept>Accept All</button>
+        <button class="cookie-banner__btn cookie-banner__btn--reject" data-cookie-reject>Reject All</button>
+        <button class="cookie-banner__btn cookie-banner__btn--manage" data-cookie-manage>Manage Preferences</button>
+      </div>
+    </div>
+  </div>
+  <div class="cookie-modal" id="cookie-modal" role="dialog" aria-label="Cookie preferences">
+    <div class="cookie-modal__content">
+      <h3 style="margin-bottom:1rem">Cookie Preferences</h3>
+      <p class="text-small text-muted" style="margin-bottom:1.5rem">Choose which cookies to allow.</p>
+      <div class="cookie-modal__category"><div class="cookie-modal__category-info"><h4>Essential</h4><p>Required for the site to function.</p></div><label class="toggle"><input type="checkbox" checked disabled><span class="toggle__slider"></span></label></div>
+      <div class="cookie-modal__category"><div class="cookie-modal__category-info"><h4>Analytics</h4><p>Helps us improve the site.</p></div><label class="toggle"><input type="checkbox" id="cookie-analytics"><span class="toggle__slider"></span></label></div>
+      <div class="cookie-modal__category"><div class="cookie-modal__category-info"><h4>Marketing</h4><p>Newsletter and social integrations.</p></div><label class="toggle"><input type="checkbox" id="cookie-marketing"><span class="toggle__slider"></span></label></div>
+      <div style="display:flex;gap:0.75rem;margin-top:1.5rem"><button class="btn btn--sage btn--small" data-cookie-save>Save</button><button class="btn btn--secondary btn--small" data-cookie-close>Cancel</button></div>
+    </div>
+  </div>
+
+  <button class="back-to-top" aria-label="Back to top">↑</button>
+  <script src="js/main.js"></script>
+</body>
+</html>
